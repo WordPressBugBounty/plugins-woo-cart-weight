@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'wpdesk/woo-cart-weight',
-        'pretty_version' => '1.9.25',
-        'version' => '1.9.25.0',
-        'reference' => 'af5becf976b8d3cdd58b5f33fd76ce10a37bbecf',
+        'pretty_version' => '1.9.26',
+        'version' => '1.9.26.0',
+        'reference' => 'd958b4fcd22dc8dd88710a56479012bc988a691d',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'wpdesk/woo-cart-weight' => array(
-            'pretty_version' => '1.9.25',
-            'version' => '1.9.25.0',
-            'reference' => 'af5becf976b8d3cdd58b5f33fd76ce10a37bbecf',
+            'pretty_version' => '1.9.26',
+            'version' => '1.9.26.0',
+            'reference' => 'd958b4fcd22dc8dd88710a56479012bc988a691d',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
